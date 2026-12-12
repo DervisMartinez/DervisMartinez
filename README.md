@@ -1,42 +1,58 @@
-<h1 align="center">Dervis Martinez</h1>
-<h3 align="center">Desarrollador Web | Estudiante de Computación</h3>
+<h1 align="center">Hola, soy Dervis Martínez 👋</h1>
+<h3 align="center">Desarrollador Full-Stack | Infraestructura & Sistemas | Ciencias de la Computación (FACYT-UC)</h3>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=DervisMartinez&label=Vistas+del+Perfil&color=0e75b6&style=for-the-badge" alt="Visitas" />
+  <a href="https://www.linkedin.com/in/dervis-martinez/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dervismartinez20@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
 <br/>
 
-## 👨‍💻 Perfil Profesional
+## 👨‍💻 Sobre mí
 
-Soy estudiante de la Licenciatura en Computación en la **Universidad de Carabobo**, enfocado en la arquitectura y desarrollo de soluciones web eficientes, escalables y orientadas a resultados. Mi metodología de trabajo se fundamenta en principios de ingeniería de software, código estructurado y la búsqueda constante de la excelencia tecnológica.
+Estudiante de **Licenciatura en Ciencias de la Computación** en la **Universidad de Carabobo (FACYT)**, con experiencia práctica en desarrollo **Full-Stack**, administración de infraestructura y análisis de datos. Me enfoco en construir sistemas web, móviles y de tiempo real que resuelvan problemas operativos concretos con arquitectura limpia y escalable.
 
-- 🎓 **Formación Académica**: Algoritmos, Estructuras de Datos, Arquitectura de Computadores y Bases de Datos.
-- 💡 **Experiencia Técnica**: Desarrollo integral de aplicaciones web, portales de clasificados y creación de plugins a la medida para entornos corporativos (WordPress).
-- 🌱 **Evolución Continua**: Adopción de mejores prácticas y exploración de nuevas tecnologías, fortaleciendo actualmente mis habilidades en lenguajes como Python, C++ y JavaScript.
-- 📫 **Contacto Directo**: [dervismartinez20@gmail.com](mailto:dervismartinez20@gmail.com)
+- 🚀 **Desarrollo Full-Stack & Tiempo Real:** Creación de plataformas web y móviles con **React, TypeScript, Laravel y Expo**, integraciones con sistemas empresariales (**Profit POS**) y monitoreo industrial conectado a **RTOS**.
+- 🖥️ **Infraestructura & Servidores:** Administración de entornos **Ubuntu Linux, Windows Server e Hyper-V**, despliegues con **Docker, Nginx y Cloudflare Tunnels**, además de gestión de redes y soporte técnico.
+- 📊 **Datos & Simulación:** Desarrollo de herramientas de estadística inferencial y simulación de **Monte Carlo** en **Python** (NumPy, SciPy).
+- 🛡️ **Formación Complementaria:** Certificaciones en redes y ciberseguridad (**Cisco CCNA 1 & Ethical Hacker**) y ciencia de datos (**IBM Data Science for Business**).
 
 <br/>
 
 ## 🛠️ Stack Tecnológico
 
 <div align="center">
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/> </a>  
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/> </a>  
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/> </a>  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/> </a>  
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="45" height="45"/> </a>  
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/> </a>  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/> </a>  
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/> </a>  
-  <a href="https://wordpress.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="45" height="45"/> </a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42"/></a>  
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42"/></a>  
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/></a>  
+  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="42" height="42"/></a>  
+  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42"/></a>  
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="42" height="42"/></a>  
+  <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="42" height="42"/></a>  
+  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42"/></a>  
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/></a>  
+  <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu Linux" width="42" height="42"/></a>  
+  <a href="https://nginx.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="42" height="42"/></a>  
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42"/></a>  
+  <a href="https://wordpress.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="42" height="42"/></a>
 </div>
 
 <br/>
 
 ## 🚀 Portafolio Web (Previsualizaciones)
 
-Sistemas y portales en los que he colaborado o desarrollado, diseñados con un enfoque en rendimiento, seguridad y experiencia de usuario.
+Sistemas y portales en los que he colaborado, liderado o desarrollado, diseñados con un enfoque en rendimiento, seguridad y experiencia de usuario.
 
 <div align="center">
   <table>
@@ -101,6 +117,15 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
 
 <br/>
 
+## 🧩 Otros Proyectos Destacados
+
+- **🚗 [Garage](https://garage-sigma-silk.vercel.app/):** App web y móvil (React + Expo) para gestión de kilometraje, mantenimiento vehicular y resguardo digital de documentos.
+- **🤝 [Acopio Venezuela](https://acopiovenezuela.org/):** Directorio informativo en PHP/WordPress de centros de acopio y ayuda humanitaria.
+- **💳 Sistema de Autopago (Profit POS):** Aplicación web en React y TypeScript con backend propio integrado a bases de datos de Profit POS.
+- **📈 Suite de Análisis Estadístico en Python:** Herramientas con NumPy y SciPy para ANOVA, pruebas de normalidad, regresión lineal múltiple y simulación de Monte Carlo.
+
+<br/>
+
 ## 📊 Analíticas de Desarrollo
 
 <div align="center">
@@ -119,5 +144,8 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
 <div align="center">
   <a href="https://www.linkedin.com/in/dervis-martinez/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil_Profesional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dervismartinez20@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-dervismartinez20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
