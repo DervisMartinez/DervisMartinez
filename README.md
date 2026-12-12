@@ -43,13 +43,13 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
     <tr>
       <td align="center">
         <a href="https://deportecentral.vercel.app/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fdeportecentral.vercel.app%2F?w=400" alt="Deporte Central" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://deportecentral.vercel.app/" alt="Deporte Central" width="350"/>
         </a>
         <br /><strong><a href="https://deportecentral.vercel.app/" target="_blank">Deporte Central</a></strong>
       </td>
       <td align="center">
         <a href="https://vallealto.com.ve" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fvallealto.com.ve%2F?w=400" alt="Valle Alto" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://vallealto.com.ve" alt="Valle Alto" width="350"/>
         </a>
         <br /><strong><a href="https://vallealto.com.ve" target="_blank">Valle Alto</a></strong>
       </td>
@@ -57,13 +57,13 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
     <tr>
       <td align="center">
         <a href="https://clasificados.radioamerica.com.ve/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fclasificados.radioamerica.com.ve%2F?w=400" alt="Clasificados Radio América" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://clasificados.radioamerica.com.ve/" alt="Clasificados Radio América" width="350"/>
         </a>
         <br /><strong><a href="https://clasificados.radioamerica.com.ve/" target="_blank">Clasificados Radio América (PM)</a></strong>
       </td>
       <td align="center">
         <a href="https://empresasdelvalle.com.ve" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fempresasdelvalle.com.ve%2F?w=400" alt="Empresas del Valle" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://empresasdelvalle.com.ve" alt="Empresas del Valle" width="350"/>
         </a>
         <br /><strong><a href="https://empresasdelvalle.com.ve" target="_blank">Empresas del Valle</a></strong>
       </td>
@@ -71,13 +71,13 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
     <tr>
       <td align="center">
         <a href="https://crm.radioamerica.com.ve/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fcrm.radioamerica.com.ve%2F?w=400" alt="CRM Radio América" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://crm.radioamerica.com.ve/" alt="CRM Radio América" width="350"/>
         </a>
         <br /><strong><a href="https://crm.radioamerica.com.ve/" target="_blank">CRM Radio América</a></strong>
       </td>
       <td align="center">
         <a href="https://monitoring.empresasdelvalle.com.ve/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fmonitoring.empresasdelvalle.com.ve%2F?w=400" alt="Monitoring Empresas del Valle" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://monitoring.empresasdelvalle.com.ve/" alt="Monitoring Empresas del Valle" width="350"/>
         </a>
         <br /><strong><a href="https://monitoring.empresasdelvalle.com.ve/" target="_blank">Monitoring Empresas del Valle</a></strong>
       </td>
@@ -85,13 +85,13 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
     <tr>
       <td align="center">
         <a href="https://eldesignadove.vercel.app/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Feldesignadove.vercel.app%2F?w=400" alt="El Designado" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://eldesignadove.vercel.app/" alt="El Designado" width="350"/>
         </a>
         <br /><strong><a href="https://eldesignadove.vercel.app/" target="_blank">El Designado</a></strong>
       </td>
       <td align="center">
         <a href="https://medi-admin-pro.vercel.app/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fmedi-admin-pro.vercel.app%2F?w=400" alt="Medi Admin Pro" width="350"/>
+          <img src="https://image.thum.io/get/width/400/crop/600/https://medi-admin-pro.vercel.app/" alt="Medi Admin Pro" width="350"/>
         </a>
         <br /><strong><a href="https://medi-admin-pro.vercel.app/" target="_blank">Medi Admin Pro (Proyecto Universitario)</a></strong>
       </td>
