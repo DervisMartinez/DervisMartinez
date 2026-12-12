@@ -14,21 +14,21 @@ Soy estudiante de la Licenciatura en Computación en la **Universidad de Carabob
 - 🎓 **Formación Académica**: Algoritmos, Estructuras de Datos, Arquitectura de Computadores y Bases de Datos.
 - 💡 **Experiencia Técnica**: Desarrollo integral de aplicaciones web, portales de clasificados y creación de plugins a la medida para entornos corporativos (WordPress).
 - 🌱 **Evolución Continua**: Adopción de mejores prácticas y exploración de nuevas tecnologías, fortaleciendo actualmente mis habilidades en lenguajes como Python, C++ y JavaScript.
-- 📫 **Contacto Directo**: [dervismartinez20@gmail.com]
+- 📫 **Contacto Directo**: [dervismartinez20@gmail.com](mailto:dervismartinez20@gmail.com)
 
 <br/>
 
 ## 🛠️ Stack Tecnológico
 
 <div align="center">
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/> </a> &nbsp;
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/> </a> &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/> </a> &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/> </a> &nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/> </a> &nbsp;
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/> </a>  
+  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/> </a>  
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/> </a>  
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/> </a>  
+  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="45" height="45"/> </a>  
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/> </a>  
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/> </a>  
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/> </a>  
   <a href="https://wordpress.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="45" height="45"/> </a>
 </div>
 
@@ -43,42 +43,55 @@ Sistemas y portales en los que he colaborado o desarrollado, diseñados con un e
     <tr>
       <td align="center">
         <a href="https://deportecentral.vercel.app/" target="_blank">
-          <!-- Servicio gratuito de screenshots dinámicos (thum.io) para mostrar una captura real de la página -->
-          <img src="https://s0.wordpress.com/mshots/v1/https://deportecentral.vercel.app?w=400" alt="Deporte Central" width="350"/>
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fdeportecentral.vercel.app%2F?w=400" alt="Deporte Central" width="350"/>
         </a>
         <br /><strong><a href="https://deportecentral.vercel.app/" target="_blank">Deporte Central</a></strong>
       </td>
       <td align="center">
         <a href="https://vallealto.com.ve" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https://vallealto.com.ve?w=400" alt="Valle Alto" width="350"/>
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fvallealto.com.ve%2F?w=400" alt="Valle Alto" width="350"/>
         </a>
         <br /><strong><a href="https://vallealto.com.ve" target="_blank">Valle Alto</a></strong>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <a href="https://clasificados.radioamerica.com.ve" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https://clasificados.radioamerica.com.ve?w=400" alt="Clasificados Radio América" width="350"/>
+        <a href="https://clasificados.radioamerica.com.ve/" target="_blank">
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fclasificados.radioamerica.com.ve%2F?w=400" alt="Clasificados Radio América" width="350"/>
         </a>
-        <br /><strong><a href="https://clasificados.radioamerica.com.ve" target="_blank">Clasificados Radio América</a></strong>
+        <br /><strong><a href="https://clasificados.radioamerica.com.ve/" target="_blank">Clasificados Radio América (PM)</a></strong>
       </td>
       <td align="center">
         <a href="https://empresasdelvalle.com.ve" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https://empresasdelvalle.com.ve?w=400" alt="Empresas del Valle" width="350"/>
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fempresasdelvalle.com.ve%2F?w=400" alt="Empresas del Valle" width="350"/>
         </a>
         <br /><strong><a href="https://empresasdelvalle.com.ve" target="_blank">Empresas del Valle</a></strong>
       </td>
     </tr>
     <tr>
       <td align="center">
+        <a href="https://crm.radioamerica.com.ve/" target="_blank">
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fcrm.radioamerica.com.ve%2F?w=400" alt="CRM Radio América" width="350"/>
+        </a>
+        <br /><strong><a href="https://crm.radioamerica.com.ve/" target="_blank">CRM Radio América</a></strong>
+      </td>
+      <td align="center">
+        <a href="https://monitoring.empresasdelvalle.com.ve/" target="_blank">
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fmonitoring.empresasdelvalle.com.ve%2F?w=400" alt="Monitoring Empresas del Valle" width="350"/>
+        </a>
+        <br /><strong><a href="https://monitoring.empresasdelvalle.com.ve/" target="_blank">Monitoring Empresas del Valle</a></strong>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
         <a href="https://eldesignadove.vercel.app/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https://eldesignadove.vercel.app/?w=400" alt="El Design a Dove" width="350"/>
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Feldesignadove.vercel.app%2F?w=400" alt="El Designado" width="350"/>
         </a>
         <br /><strong><a href="https://eldesignadove.vercel.app/" target="_blank">El Designado</a></strong>
       </td>
       <td align="center">
         <a href="https://medi-admin-pro.vercel.app/" target="_blank">
-          <img src="https://s0.wordpress.com/mshots/v1/https://medi-admin-pro.vercel.app/?w=400" alt="Medi Admin Pro" width="350"/>
+          <img src="https://s0.wordpress.com/mshots/v1/https%3A%2F%2Fmedi-admin-pro.vercel.app%2F?w=400" alt="Medi Admin Pro" width="350"/>
         </a>
         <br /><strong><a href="https://medi-admin-pro.vercel.app/" target="_blank">Medi Admin Pro (Proyecto Universitario)</a></strong>
       </td>
