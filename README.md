@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="./dervismartinez.png" alt="Portada Dervis Martínez" width="100%" />
+</div>
+
+<br/>
+
 <h1 align="center">Hola, soy Dervis Martínez 👋</h1>
 <h3 align="center">Desarrollador Full-Stack | Infraestructura & Sistemas | Ciencias de la Computación (FACYT-UC)</h3>
 
